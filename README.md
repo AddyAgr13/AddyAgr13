@@ -28,8 +28,12 @@ Searches decades of market history (2,944 weekly windows back to 1970) for stret
 
 ![Stock Analyser Website best matches](stock-analyser-3.png)
 
-### [The Drone Project — SmartNet research tracker](https://addyagr13.github.io/)
+### [Research Project Tracker Webpage — SmartNet research tracker](https://addyagr13.github.io/)
 
 Living tracker for UNC Charlotte SmartNet precision-landing: brief, hardware/software notes, progress, and open questions. FAA TRUST certified.
 
-![The Drone Project](drone-project-showcase.png)
+![Research Project Tracker Webpage](drone-project-showcase.png)
+
+![Research Project Tracker questions](research-tracker-2-redacted.png)
+
+![Research Project Tracker files](research-tracker-3-redacted.png)
