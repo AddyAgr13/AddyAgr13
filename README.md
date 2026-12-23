@@ -8,6 +8,10 @@ Computer Engineering @ UNC Charlotte | SmartNet Lab — Drone Precision Landing 
 
 ## Featured projects
 
+### Omen — completed Windows project
+
+Completed and fully working — essentially SkyDive that works on Windows.
+
 ### [Rune HQ — personal tracking system](https://addyagr13.github.io/)
 
 My personal tracking system: projects, deadlines, and status in one dashboard (Needs you / Watching / Parked / Done), with dedicated StockTrader and freelance-pipeline tabs. Personal stuff, organized. Built/iterated with AI agents, used daily.
