@@ -10,7 +10,7 @@ Computer Engineering @ UNC Charlotte | SmartNet Lab — Drone Precision Landing 
 
 ### Omen — completed Windows project
 
-Completed and fully working — essentially SkyDive that works on Windows. Its identity is a futuristic neural complex: branching neural pathways and signal nodes converging on a single watching core — a sign in the network, true to the name Omen.
+Completed and fully working — essentially SkyDive that works on Windows.
 
 ### [Rune HQ — personal tracking system](https://addyagr13.github.io/)
 
